@@ -1,6 +1,6 @@
 # Hear Ya Go! — marketing website
 
-Static responsive website for the iPad music companion. No framework, package manager, or build step needed.
+Static responsive website for the iPad and iPhone music companion. No framework, package manager, or build step needed.
 
 ## Open on a Mac
 
@@ -15,7 +15,7 @@ Static responsive website for the iPad music companion. No framework, package ma
 3. Open http://localhost:8080 in Safari or Chrome (`open http://localhost:8080`).
 4. Press Control-C in Terminal to stop the local server.
 
-The demo's key-change buttons display preset examples. **The website does not actually listen to audio.** The real iPad app provides that capability.
+The demo's key-change buttons display preset examples. **The website does not actually listen to audio.** The real app provides that capability.
 
 ## Before making the website public
 
@@ -24,7 +24,7 @@ The demo's key-change buttons display preset examples. **The website does not ac
 - Re-check `privacy.html` against the shipping app whenever its data handling changes.
 - Publish to a domain with HTTPS (Netlify, GitHub Pages, Cloudflare Pages, or another static host).
 - Decide whether Google Fonts' third-party font requests meet your privacy needs; self-host or use system fonts if not.
-- Collect real iPad screenshots for App Store Connect; the animated website mockup is illustrative and **is not a real app screenshot**.
+- Collect real iPad and iPhone screenshots for App Store Connect; the animated website mockup is illustrative and **is not a real app screenshot**.
 
 ## Files
 
