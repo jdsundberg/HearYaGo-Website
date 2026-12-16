@@ -19,7 +19,7 @@ The demo's key-change buttons display preset examples. **The website does not ac
 
 ## Before making the website public
 
-- Change 'Coming to iPad' to a real App Store button **only after** Apple provides the live URL.
+- Link the 'Now available' buttons to the App Store once Apple provides the live URL.
 - Confirm the brand name and domain aren't conflicting with existing marks.
 - Re-check `privacy.html` against the shipping app whenever its data handling changes.
 - Publish to a domain with HTTPS (Netlify, GitHub Pages, Cloudflare Pages, or another static host).
