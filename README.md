@@ -21,7 +21,7 @@ The demo's key-change buttons display preset examples. **The website does not ac
 
 - Change 'Coming to iPad' to a real App Store button **only after** Apple provides the live URL.
 - Confirm the brand name and domain aren't conflicting with existing marks.
-- Verify and finalize the app-specific privacy policy against the shipping code, including ShazamKit and any other third-party services.
+- Re-check `privacy.html` against the shipping app whenever its data handling changes.
 - Publish to a domain with HTTPS (Netlify, GitHub Pages, Cloudflare Pages, or another static host).
 - Decide whether Google Fonts' third-party font requests meet your privacy needs; self-host or use system fonts if not.
 - Collect real iPad screenshots for App Store Connect; the animated website mockup is illustrative and **is not a real app screenshot**.
@@ -31,7 +31,7 @@ The demo's key-change buttons display preset examples. **The website does not ac
 - `index.html`: landing page
 - `styles.css`: responsive design
 - `script.js`: preset interactive demonstration
-- `privacy.html`: website privacy draft with shipping-app verification notes
+- `privacy.html`: privacy policy for the app and website
 - `support.html`: help page with support email
 - `assets/favicon.svg`: editable vector brand icon
 - `assets/branding-reference.png`: earlier visual branding reference
